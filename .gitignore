@@ -3,3 +3,6 @@
 input.txt
 *input.txt
 input_*.txt
+inputs/
+target/
+.idea/
