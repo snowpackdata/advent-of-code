@@ -26,6 +26,7 @@ fn main() {
     let (part1, part2): (Part, Part) = match day {
         0 => (days::day00::part1, days::day00::part2),
         1 => (days::day01::part1, days::day01::part2),
+        2 => (days::day02::part1, days::day02::part2),
         _ => panic!("day {day} does not exist yet"),
     };
 
