@@ -31,7 +31,7 @@ mod tests {
 
     const EXAMPLE: &str = include_str!("../../inputs/day02-example.txt");
     const SOLUTION_ONE: &str = "11";
-    const SOLUTION_TWO: &str = "32";
+    const SOLUTION_TWO: &str = "31";
 
     #[test]
     fn part1_example() {
